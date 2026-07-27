@@ -1,0 +1,41 @@
+{
+    "Name": "Dynamic Cooling",
+    "Identifier": "25ac9c96-885e-4733-a437-a5d4863a1c7e",
+    "Version": {
+        "Major": "1",
+        "Minor": "8",
+        "Patch": "1",
+        "Build": "0"
+    },
+    "Author": "RegulusRemains",
+    "Homepage": "https://github.com/RegulusRemains/nina-dynamic-cooling",
+    "Repository": "https://github.com/RegulusRemains/nina-dynamic-cooling",
+    "License": "MPL-2.0",
+    "LicenseURL": "https://www.mozilla.org/en-US/MPL/2.0/",
+    "ChangelogURL": "https://github.com/RegulusRemains/nina-dynamic-cooling/blob/main/CHANGELOG.md",
+    "Tags": [
+        "Camera",
+        "Cooling",
+        "Temperature",
+        "Automation"
+    ],
+    "MinimumApplicationVersion": {
+        "Major": "3",
+        "Minor": "0",
+        "Patch": "0",
+        "Build": "3001"
+    },
+    "Descriptions": {
+        "ShortDescription": "Ambient-based camera cooling that selects the coldest reachable temperature in your dark library, without stalling on warm nights.",
+        "LongDescription": "Dynamic Cooling sets the camera's cooling target from the ambient temperature each night instead of using a fixed setpoint. It is meant for observatories where the temperature changes enough from night to night that one fixed setpoint either wastes cooling headroom or stalls the sequence when the cooler cannot reach it.\r\n\r\nSet the temperature source, realistic camera cooling power, timeout, and dark-library temperatures once on the Plugins > Dynamic Cooling options page. Add one Dynamic Cool Camera instruction to your sequence. It cools to the coldest enabled temperature the camera can reach for the current ambient, so every light frame matches a dark you already have. In After Each Target it can step colder as the night cools; it never warms the camera mid-session, and backs off if the cooler is already maxed out.\r\n\r\nVersion 1.8 removed the ambient/dew-point heater trigger because it modeled the wrong surface and could strand the heater on after a sequence. Use the camera firmware's anti-dew cooler linkage when available, or NINA's native-driver dew-heater setting, so the heater stays on whenever the sensor is cooled. Version 1.8.1 sets the default cooling capability to the more realistic field value of 30 degrees C below ambient.\r\n\r\nProvided under the Mozilla Public License 2.0.",
+        "FeaturedImageURL": "https://raw.githubusercontent.com/RegulusRemains/nina-dynamic-cooling/main/assets/options.jpg",
+        "ScreenshotURL": "https://raw.githubusercontent.com/RegulusRemains/nina-dynamic-cooling/main/assets/options.jpg",
+        "AltScreenshotURL": ""
+    },
+    "Installer": {
+        "URL": "https://github.com/RegulusRemains/nina-dynamic-cooling/releases/download/v1.8.1.0/NINA.Plugin.DynamicCooling.dll",
+        "Type": "DLL",
+        "Checksum": "E23FD61B81F863D2E3349D40470D20E3C54F5656A7549D6CD02DB48884B60E40",
+        "ChecksumType": "SHA256"
+    }
+}
